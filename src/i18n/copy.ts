@@ -5,15 +5,17 @@ export const copyByLanguage: Record<Language, Copy> = {
     nav: {
       about: "Sobre mí",
       skills: "Tecnologías",
+      infrastructure: "Infraestructura",
       projects: "Proyectos",
       contact: "Contacto",
     },
     hero: {
-      badge: "Sistemas | Soporte de aplicaciones | Integraciones",
+      badge: "Infraestructura IT · Sistemas · Integraciones",
       title: "Maximiliano Quintana",
       subtitle:
         "Profesional de tecnología con más de 13 años de experiencia combinando soporte de aplicaciones, sistemas empresariales, infraestructura, integraciones y desarrollo de software. Conecto necesidades de negocio con soluciones técnicas: analizo problemas, diagnostico incidentes, integro sistemas y participo en la implementación de mejoras.",
       ctaPrimary: "Ver proyectos",
+      ctaInfrastructure: "Ver experiencia IT",
       ctaSecondary: "Contactar",
       ctaResume: "Ver CV",
       resumeFileName: "maximiliano-quintana-resume-es.pdf",
@@ -132,7 +134,7 @@ export const copyByLanguage: Record<Language, Copy> = {
     contact: {
       title: "Contacto",
       intro:
-        "Estoy abierto a oportunidades en soporte de aplicaciones, análisis de sistemas, integraciones, implementación técnica y desarrollo de software empresarial.",
+        "Estoy abierto a oportunidades en infraestructura IT, administración de sistemas, soporte de aplicaciones, análisis de sistemas, integraciones, implementación técnica y desarrollo de software empresarial.",
       emailLabel: "Email",
       locationLabel: "Ubicación",
       openToWork:
@@ -144,15 +146,17 @@ export const copyByLanguage: Record<Language, Copy> = {
     nav: {
       about: "About",
       skills: "Skills",
+      infrastructure: "Infrastructure",
       projects: "Projects",
       contact: "Contact",
     },
     hero: {
-      badge: "Systems | Application Support | Integrations",
+      badge: "IT Infrastructure · Systems · Integrations",
       title: "Maximiliano Quintana",
       subtitle:
         "Technology professional with over 13 years of experience combining application support, enterprise systems, infrastructure, integrations, and software development. I connect business needs with technical solutions by analyzing problems, troubleshooting incidents, integrating systems, and implementing improvements.",
       ctaPrimary: "View projects",
+      ctaInfrastructure: "Explore IT experience",
       ctaSecondary: "Contact me",
       ctaResume: "View Resume",
       resumeFileName: "maximiliano-quintana-resume-en.pdf",
@@ -271,7 +275,7 @@ export const copyByLanguage: Record<Language, Copy> = {
     contact: {
       title: "Contact",
       intro:
-        "I am open to opportunities in application support, systems analysis, integrations, technical implementation, and enterprise software development.",
+        "I am open to opportunities in IT infrastructure, system administration, application support, systems analysis, integrations, technical implementation, and enterprise software development.",
       emailLabel: "Email",
       locationLabel: "Location",
       openToWork: "Available for interviews and new professional challenges.",
