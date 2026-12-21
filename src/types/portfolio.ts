@@ -20,6 +20,7 @@ export type Copy = {
   nav: {
     about: string;
     skills: string;
+    infrastructure: string;
     projects: string;
     contact: string;
   };
@@ -28,6 +29,7 @@ export type Copy = {
     title: string;
     subtitle: string;
     ctaPrimary: string;
+    ctaInfrastructure: string;
     ctaSecondary: string;
     ctaResume: string;
     resumeFileName: string;

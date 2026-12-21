@@ -1,0 +1,63 @@
+.ai-workflow {
+  padding: clamp(1rem, 4vw, 2.3rem);
+  background: radial-gradient(ellipse at top left, #33f3e00d, transparent 65%), var(--bg-panel);
+}
+.ai-workflow > p { max-width: 85ch; }
+.ai-example {
+  padding: clamp(1rem, 2.5vw, 1.65rem);
+  margin-block: .4rem;
+  background: #050d18cc;
+  border: 1px solid var(--line);
+  border-radius: .9rem;
+}
+.ai-example > span { font-size: .82rem; color: var(--amber); font-weight: 700; }
+.ai-example h3 { margin: .45rem 0 1.35rem; }
+.ai-flow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem; }
+.ai-flow button {
+  position: relative;
+  cursor: pointer;
+  border-radius: .65rem;
+  border: 1px solid #395366;
+  background: #101c2b;
+  color: var(--text-main);
+  font: inherit;
+  font-size: .92rem;
+  font-weight: 600;
+  padding: .85rem .5rem;
+  transition: border-color .2s, background-color .2s;
+}
+.ai-flow button:hover, .ai-flow button[aria-pressed="true"] { border-color: var(--cyan); }
+.ai-flow button[aria-pressed="true"] { background: #103739; color: var(--cyan); }
+.ai-flow button:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; }
+.ai-flow button:not(:last-child)::after {
+  content: "→";
+  position: absolute;
+  left: calc(100% + 1px);
+  top: 50%;
+  transform: translateY(-50%);
+  width: 2rem;
+  pointer-events: none;
+  color: var(--cyan);
+  font-size: 1.25rem;
+}
+#ai-detail { margin-top: 1.25rem; min-height: 3.4em; }
+#ai-detail p { border-left: 2px solid var(--cyan); padding-left: 1rem; margin: 0; }
+.ai-tools { font-size: .88rem; }
+.ai-tools strong { color: var(--text-main); margin-right: .65rem; }
+@media (prefers-reduced-motion: no-preference) {
+  #ai-detail p { animation: ai-appear .28s ease-out; }
+  .ai-flow button[aria-pressed="true"]::after { animation: ai-signal .95s ease-out 2; }
+}
+@keyframes ai-appear { from { opacity: .35; transform: translateY(5px); } }
+@keyframes ai-signal { 50% { opacity: .4; color: var(--amber); } }
+@media (max-width: 850px) {
+  .ai-flow { grid-template-columns: 1fr; gap: 1.55rem; }
+  .ai-flow button:not(:last-child)::after {
+    content: "↓";
+    left: 50%;
+    top: calc(100% + 1px);
+    transform: translateX(-50%);
+    line-height: 1.55rem;
+  }
+  .ai-tools strong { display: block; margin-bottom: .3rem; }
+}

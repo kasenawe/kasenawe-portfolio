@@ -4,6 +4,8 @@ import { copyByLanguage } from "./i18n/copy";
 import { Header } from "./components/Header";
 import { HeroSection } from "./components/HeroSection";
 import { AboutSection } from "./components/AboutSection";
+import { InfrastructureSection } from "./components/InfrastructureSection";
+import { AiWorkflow } from "./components/AiWorkflow";
 import { SkillsSection } from "./components/SkillsSection";
 import { ProjectsSection } from "./components/ProjectsSection";
 import { ContactSection } from "./components/ContactSection";
@@ -24,7 +26,9 @@ function App() {
       <main id="top">
         <HeroSection hero={copy.hero} />
         <AboutSection about={copy.about} />
+        <InfrastructureSection language={language} />
         <SkillsSection skills={copy.skills} />
+        <AiWorkflow language={language} />
         <ProjectsSection projects={copy.projects} />
         <ContactSection contact={copy.contact} profile={profileConfig} />
       </main>
