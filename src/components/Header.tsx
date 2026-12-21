@@ -17,6 +17,7 @@ export function Header({ nav, language, setLanguage }: Props) {
         <a href="#about">{nav.about}</a>
         <a href="#infrastructure">{nav.infrastructure}</a>
         <a href="#skills">{nav.skills}</a>
+        <a href="#ai">{language === "es" ? "IA aplicada" : "Applied AI"}</a>
         <a href="#projects">{nav.projects}</a>
         <a href="#contact">{nav.contact}</a>
       </nav>
