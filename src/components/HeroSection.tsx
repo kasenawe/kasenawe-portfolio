@@ -1,5 +1,5 @@
 import type { Copy } from "../types/portfolio";
-import avatarImg from "../assets/avatar.png";
+import avatarImg from "../assets/avatar.webp";
 
 type Props = { hero: Copy["hero"] };
 
@@ -18,7 +18,7 @@ export function HeroSection({ hero }: Props) {
         </div>
       </div>
       <div className="hero-portrait">
-        <img className="hero-avatar" src={avatarImg} alt={hero.title} />
+        <img className="hero-avatar" src={avatarImg} alt={hero.title} width={600} height={600} />
       </div>
     </section>
   );
