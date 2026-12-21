@@ -13,8 +13,9 @@ export function Header({ nav, language, setLanguage }: Props) {
         MQ
       </a>
 
-      <nav className="site-nav" aria-label="Main navigation">
+      <nav className="site-nav" aria-label={language === "es" ? "Navegación principal" : "Main navigation"}>
         <a href="#about">{nav.about}</a>
+        <a href="#infrastructure">{nav.infrastructure}</a>
         <a href="#skills">{nav.skills}</a>
         <a href="#projects">{nav.projects}</a>
         <a href="#contact">{nav.contact}</a>
@@ -23,11 +24,12 @@ export function Header({ nav, language, setLanguage }: Props) {
       <div
         className="language-switch"
         role="group"
-        aria-label="Language switcher"
+        aria-label={language === "es" ? "Cambiar idioma" : "Language switcher"}
       >
         <button
           type="button"
           className={language === "es" ? "active" : ""}
+          aria-pressed={language === "es"}
           onClick={() => setLanguage("es")}
         >
           ES
@@ -35,6 +37,7 @@ export function Header({ nav, language, setLanguage }: Props) {
         <button
           type="button"
           className={language === "en" ? "active" : ""}
+          aria-pressed={language === "en"}
           onClick={() => setLanguage("en")}
         >
           EN
